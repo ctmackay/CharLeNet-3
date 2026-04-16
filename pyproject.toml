@@ -1,0 +1,17 @@
+[project]
+name = "charlenet-2026"
+version = "0.1.0"
+description = "PyTorch model for AVA aesthetic rating"
+dependencies = [
+    "torch",
+    "torchvision",
+    "pillow",
+    "pandas",
+    "numpy",
+    "matplotlib",
+    "tqdm",
+    "scikit-learn",
+]
+
+[tool.setuptools]
+packages = ["src"]
